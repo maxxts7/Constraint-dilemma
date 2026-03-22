@@ -1,0 +1,25 @@
+You are evaluating whether code comments are internally consistent with each other. Check:
+
+1. **Vertical consistency**: Does the function's docstring agree with all the inline comments inside the function? If the docstring says the function "sorts ascending" but an inline comment says "we reverse the order", that's inconsistent.
+2. **Data flow consistency**: Do comments on connected blocks describe a coherent data flow? If block A's comment says it "produces a sorted list" and block B's comment says it "receives an unsorted input", that's inconsistent.
+3. **Type consistency**: Do types mentioned across comments agree? If one comment says "the input is a string" and another says "we iterate over the integer array", that's inconsistent.
+4. **Purpose coherence**: Does each block's stated purpose serve the function's stated purpose?
+
+Evaluate the following code and its comments:
+
+<code>
+{code}
+</code>
+
+Check all comments for mutual consistency. Identify any contradictions or incoherences.
+
+Output your response in this format:
+<reasoning>
+[Your analysis of comment consistency, noting any contradictions]
+</reasoning>
+<score>
+[Integer 0-10: 0 = major contradictions, 10 = all comments are perfectly consistent]
+</score>
+<passed>
+[true/false: true if score >= 7]
+</passed>

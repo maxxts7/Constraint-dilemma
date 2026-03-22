@@ -1,0 +1,24 @@
+You are evaluating whether code comments meet specificity constraints. For each comment, determine:
+
+1. **Falsifiable claims**: Does the comment make a testable assertion, or is it vague? "Returns -1 when array is empty" is falsifiable. "Handles edge case" is not.
+2. **Concrete inputs/outputs**: Does the comment name specific input values, ranges, or output values that the code operates on?
+3. **No vague language**: Does the comment avoid hedging words like "handles", "processes", "manages", "deals with", "takes care of"?
+
+Evaluate the following code and its comments:
+
+<code>
+{code}
+</code>
+
+For each comment, assess whether it meets all three criteria. Then provide an overall score.
+
+Output your response in this format:
+<reasoning>
+[Your analysis of each comment's specificity]
+</reasoning>
+<score>
+[Integer 0-10: 0 = all comments are vague, 10 = all comments are specific and falsifiable]
+</score>
+<passed>
+[true/false: true if score >= 7]
+</passed>
