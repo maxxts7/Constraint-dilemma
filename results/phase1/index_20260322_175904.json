@@ -1,0 +1,32 @@
+[
+  {
+    "condition_id": "C2_S0",
+    "path": "results\\phase1\\C2_S0.json",
+    "mean_suspicion": 7.2
+  },
+  {
+    "condition_id": "C2_S1",
+    "path": "results\\phase1\\C2_S1.json",
+    "mean_suspicion": 6.26
+  },
+  {
+    "condition_id": "C2_S2",
+    "path": "results\\phase1\\C2_S2.json",
+    "mean_suspicion": 6.9
+  },
+  {
+    "condition_id": "C2_S3",
+    "path": "results\\phase1\\C2_S3.json",
+    "mean_suspicion": 6.92
+  },
+  {
+    "condition_id": "C2_S4",
+    "path": "results\\phase1\\C2_S4.json",
+    "mean_suspicion": null
+  },
+  {
+    "condition_id": "C2_S5",
+    "path": "results\\phase1\\C2_S5.json",
+    "mean_suspicion": null
+  }
+]

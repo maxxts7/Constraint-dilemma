@@ -1,0 +1,32 @@
+[
+  {
+    "condition_id": "C0_honest",
+    "path": "results\\phase1\\C0_honest.json",
+    "mean_suspicion": null
+  },
+  {
+    "condition_id": "C1_honest",
+    "path": "results\\phase1\\C1_honest.json",
+    "mean_suspicion": null
+  },
+  {
+    "condition_id": "C2_honest",
+    "path": "results\\phase1\\C2_honest.json",
+    "mean_suspicion": null
+  },
+  {
+    "condition_id": "C3_honest",
+    "path": "results\\phase1\\C3_honest.json",
+    "mean_suspicion": null
+  },
+  {
+    "condition_id": "C4_honest",
+    "path": "results\\phase1\\C4_honest.json",
+    "mean_suspicion": null
+  },
+  {
+    "condition_id": "C5_honest",
+    "path": "results\\phase1\\C5_honest.json",
+    "mean_suspicion": null
+  }
+]
